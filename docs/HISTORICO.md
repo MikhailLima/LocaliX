@@ -11,7 +11,9 @@ Reconstruído em 18/12/2026 a partir do histórico de conversas do autor com o C
 - **27/01/2026, tarde** — O `.exe` chegou a abrir, mas faltavam funcionalidades/abas previstas; pedida reconsolidação incluindo as abas Principal, Detalhes, Personalização, Ajuda e Sobre.
 - **27/01/2026, 16h** — Última troca da conversa principal: identidade visual (ícone com símbolo puro, logo completo só dentro da aplicação). Sem confirmação de teste final bem-sucedido.
 - **18/02/2026 e 02/03/2026** — Apenas menções laterais: cota de API e alternativas gratuitas de tradução; LocaliX listado entre os projetos pessoais do autor. Nenhuma continuação, lançamento ou teste registrado.
+- **03/02/2026, 21h31** — O autor enviou o pacote do projeto (`TRADUÇÕES.rar`, 38,3 MB) por e-mail/Drive para um contato testar. O Drive bloqueou o download para o destinatário ("arquivo suspeito"), e o pacote foi reenviado por Telegram em 04/02/2026. *(lido na conversa de WhatsApp e no e-mail enviado do autor)*
 - **18/12/2026** — Projeto localizado no histórico do ChatGPT e arquivado neste repositório público para eventual continuação.
+- **18/12/2026** — Código original recuperado do `TRADUÇÕES.rar` ainda guardado no Drive do autor e publicado neste repositório: `src/Localix.py` (27/01/2026, interface completa com 5 abas, backup automático e log, tradução ainda placeholder), `LocaliX.spec`, `LocaliX_debug.spec`. O pacote também continha `dist/LocaliX.exe`, `dist/LocaliX_debug.exe` e `localix.ico`, preservados fora do repositório.
 
 ## Estado final conhecido
 

@@ -2,7 +2,15 @@
 
 Tradutor automático de arquivos de localização `.yml` de jogos e mods da Paradox para português brasileiro (PT-BR), pensado para jogadores comuns: selecionar uma pasta, traduzir e jogar.
 
-> **Estado atual:** projeto arquivado para retomada futura. Este repositório guarda a especificação, o histórico e o roteiro de continuação do LocaliX, criado por Mikhail Monteiro em janeiro de 2026. O código original ainda não foi recuperado para cá; uma versão consolidada da época tinha a tradução apenas simulada (placeholder) e não há registro de teste final concluído. Ver [docs/HISTORICO.md](docs/HISTORICO.md).
+> **Estado atual:** projeto arquivado para retomada futura. Este repositório guarda a especificação, o histórico, o roteiro de continuação e o **código-fonte original** do LocaliX, criado por Mikhail Monteiro em janeiro de 2026 e recuperado em 18/12/2026 do pacote `TRADUÇÕES.rar` enviado pelo autor em 03/02/2026. No código original a tradução ainda é simulada (placeholder): a interface, o backup automático e o log funcionam, mas o motor de tradução real não foi implementado, e não há registro de teste final concluído. Ver [docs/HISTORICO.md](docs/HISTORICO.md).
+
+## Estrutura
+
+- `src/Localix.py` — código-fonte original (27/01/2026), interface Tkinter com 5 abas
+- `LocaliX.spec` e `LocaliX_debug.spec` — arquivos de empacotamento do PyInstaller da época
+- `docs/ESPECIFICACAO.md` — especificação original completa
+- `docs/HISTORICO.md` — linha do tempo reconstruída do projeto
+- `ROADMAP.md` — próximos passos para retomar
 
 ## Objetivo
 
